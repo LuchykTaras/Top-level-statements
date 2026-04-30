@@ -1,0 +1,13 @@
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\Top level statements.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\Top level statements.csproj.CoreCompileInputs.cache
+C:\Users\taras\source\repos\Top level statements\bin\Debug\net10.0\Top level statements.exe
+C:\Users\taras\source\repos\Top level statements\bin\Debug\net10.0\Top level statements.dll.config
+C:\Users\taras\source\repos\Top level statements\bin\Debug\net10.0\Top level statements.deps.json
+C:\Users\taras\source\repos\Top level statements\bin\Debug\net10.0\Top level statements.runtimeconfig.json
+C:\Users\taras\source\repos\Top level statements\bin\Debug\net10.0\Top level statements.dll
+C:\Users\taras\source\repos\Top level statements\bin\Debug\net10.0\Top level statements.pdb
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\Top level statements.dll
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\refint\Top level statements.dll
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\Top level statements.pdb
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\Top level statements.genruntimeconfig.cache
+C:\Users\taras\source\repos\Top level statements\obj\Debug\net10.0\ref\Top level statements.dll

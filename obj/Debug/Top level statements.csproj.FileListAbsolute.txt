@@ -1,0 +1,7 @@
+C:\Users\taras\source\repos\Top level statements\obj\Debug\Top level statements.csproj.AssemblyReference.cache
+C:\Users\taras\source\repos\Top level statements\obj\Debug\Top level statements.csproj.CoreCompileInputs.cache
+C:\Users\taras\source\repos\Top level statements\bin\Debug\Top level statements.exe.config
+C:\Users\taras\source\repos\Top level statements\bin\Debug\Top level statements.exe
+C:\Users\taras\source\repos\Top level statements\bin\Debug\Top level statements.pdb
+C:\Users\taras\source\repos\Top level statements\obj\Debug\Top level statements.exe
+C:\Users\taras\source\repos\Top level statements\obj\Debug\Top level statements.pdb
